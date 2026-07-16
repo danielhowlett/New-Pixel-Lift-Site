@@ -1,0 +1,73 @@
+{
+  "viewports": {
+    "desktop": {
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "documentHeight": 11654,
+      "h1Count": 1,
+      "title": "Pixel Lift \u2014 Websites that move businesses forward",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    "tablet": {
+      "clientWidth": 768,
+      "scrollWidth": 768,
+      "documentHeight": 10343,
+      "h1Count": 1,
+      "title": "Pixel Lift \u2014 Websites that move businesses forward",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    "mobile": {
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "documentHeight": 12624,
+      "h1Count": 1,
+      "title": "Pixel Lift \u2014 Websites that move businesses forward",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  },
+  "interactions": {
+    "desktopSliderNext": 1,
+    "desktopHeaderScrolled": true,
+    "tabletSliderNext": 1,
+    "tabletHeaderScrolled": true,
+    "mobileMenuOpen": {
+      "expanded": "true",
+      "navOpen": true,
+      "bodyLocked": true,
+      "focusedText": "Work"
+    },
+    "focusTrapBackward": "Contact",
+    "mobileMenuEscapeClose": {
+      "expanded": "false",
+      "focusedIsToggle": true
+    },
+    "mobileSliderNext": 1,
+    "mobileHeaderScrolled": true
+  },
+  "accessibility": {
+    "reducedMotion": {
+      "allRevealContentVisible": true,
+      "marqueeAnimationDuration": "1e-05s"
+    }
+  },
+  "build": {
+    "files": [
+      "_headers",
+      "assets/favicon.svg",
+      "assets/project-abby.svg",
+      "assets/project-cutoff.svg",
+      "assets/project-echelon.svg",
+      "assets/project-hc.svg",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "allExpectedAssetsExist": true
+  }
+}
